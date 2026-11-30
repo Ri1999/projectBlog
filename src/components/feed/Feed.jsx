@@ -125,8 +125,8 @@ const Feed = () => {
     ) : filterFeedData?.length === 0 ? (
         // Case 2: Database me posts hain, par search match nahi hua
 
-        <div style={{display:"flex", height:"60vh", justifyContent:"", alignItems:""}} >
-        <p style={{ textAlign: "center", color: "#344e41", fontFamily: "Fondamento, cursive", fontWeight: "600", fontSize: "1rem", alignSelf:"baseline" }}>
+        <div style={{display:"flex", height:"60vh", justifyContent:"center", alignItems:""}} >
+        <p style={{ color: "#344e41", fontFamily: "Fondamento, cursive", fontWeight: "600", fontSize: "1rem", alignSelf:"baseline" }}>
             We couldn't find any stories matching that 😞
         </p>
         </div>

@@ -45,6 +45,7 @@
 .error-text{
     font-family: 'Sansation', sans-serif;
     color: red;
+    font-size: 1rem;
     /* text-align: left; */
     /* align-self: flex-start; */
 }

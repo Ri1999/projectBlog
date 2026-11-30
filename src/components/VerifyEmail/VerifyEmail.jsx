@@ -23,9 +23,9 @@ const VerifyEmail = () => {
             minWidth:"520px",
             height:"400px",
             alignItems:"center",
-            fontSize:"1.2rem",
+            fontSize:"1rem",
             fontFamily: "Sansation, sans-serif",
-            color:"#f10f0f",
+            // color:"#e5b2a3",
     }
 
     useEffect(()=>{
@@ -60,11 +60,11 @@ const VerifyEmail = () => {
   return (
     < >
         {loading? 
-        <div style={verifyStyle} ><h2 style={{color:"green"}} >Verifying your email, please wait...</h2><FcClock size={50} /></div>
+        <div style={verifyStyle} ><h2 style={{color:"#e5b2a3"}} ><i>Verifying your email, please wait. . .</i></h2><FcClock /></div>
         : 
         <div
         style={verifyStyle}
-        ><h2>Link expired</h2><FcExpired size={50} /></div>  }
+        ><h2>Link expired</h2><FcExpired /></div>  }
     </>
   )
 }
