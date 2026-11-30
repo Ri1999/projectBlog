@@ -119,8 +119,9 @@ const Feed = () => {
             <h1>
                 Charukavya is ready for its very first tale.
             </h1>
+            {/* <h2>Read tales, poems, and thoughts spilled by writers across Charukavya.</h2> */}
             <h2>Be the pioneer!</h2>
-            <p>Be the one who writes the first story. ✨</p>
+            <p>Read tales, poems, and thoughts spilled by writers across Charukavya. . . ✨</p>
         </div>
     ) : filterFeedData?.length === 0 ? (
         // Case 2: Database me posts hain, par search match nahi hua

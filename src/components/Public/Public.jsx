@@ -17,7 +17,9 @@ const Public = () => {
 
         <h1 className="hero-heading">A Quiet Corner for Your Loudest Thoughts</h1>
         <p className="hero-subheading">
-          Write, build communities, discover stories, and support the voices you love—with zero platform cuts.
+          An independent publishing platform built for <b>writers</b> and <b>poets</b>.
+          <br />
+          Come to read? then discover stories you love—and whenever the mood strikes, publish your own.
         </p>
         <div className="hero-buttons">
           <button 
@@ -75,7 +77,7 @@ const Public = () => {
           <div className="card-icon"><FaHandHoldingHeart color="red" className="card-icon" size={32} /></div>
           <div className="public-marketings" >
           <h3>For the Creators</h3>
-          <p >Empower the voices you love. Send direct financial support via UPI instantly from the story page. We take absolute zero commission—every single rupee goes straight to the <b>writer</b>.</p>
+          <p >Readers can direct financial support you via UPI instantly from the reading page. We take absolute zero commission—every single rupee goes straight to <b>you</b>.</p>
           </div>
         </div>
 

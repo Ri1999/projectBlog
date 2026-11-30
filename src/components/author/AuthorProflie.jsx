@@ -54,7 +54,7 @@ const AuthorProflie = () => {
 
 
         if(selfProfile){
-            // navigate("/inkStation", { replace: true })
+            navigate("/inkStation", { replace: true })
         }
 
         const meetAuthor = async()=>{

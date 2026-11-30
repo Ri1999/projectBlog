@@ -138,8 +138,8 @@ const AllPosts = () => {
             
             
             >Your Ink Creation is Empty.</h1>
-            <h2>Pour your thoughts onto the <span style={{color:"#b85b3c"}} >Spill Ink</span> and share your first story with us!</h2>
-            <p>✨ Write Your First Story</p>
+            <h2>This is where all your written stories and drafts will appear.</h2>
+            <p style={{color:"black"}} >✨ Write Your First Story at <span style={{color:"#b85b3c"}} >Spill Ink</span></p>
 
         </div>
         :<div className="grid-container" >
