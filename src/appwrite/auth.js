@@ -153,7 +153,11 @@ async passwordRecovery({email,url}){
         return recovery;
         
     }catch(err){
+        if(err?.code === 429){
+            throw new globalThis.Error("Too many requests. Please wait a few minutes before trying again")
+        }
         console.error("passwordRecovery Error: ",err.message)
+        throw err;
     }
     
 }

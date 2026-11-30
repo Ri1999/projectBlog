@@ -203,7 +203,7 @@ p{
 }
 @media screen and (max-width: 480px){
     .about-us-heading{
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
     .about-us-p{
         font-size: 0.9rem;
@@ -216,7 +216,7 @@ p{
         font-size: 0.8rem;
     }
     .contactUs-heading{
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
     .contactUs-p{
         font-size: 0.9rem;
@@ -226,7 +226,7 @@ p{
         color: #1d3557;
     }
     .shareFeedback-heading, .faqs-heading, .terms-header, .privacy-heading{
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
     .shareFeedback-p, .faqs-p, .terms-section p ,.privacy-section p{
         font-size: 0.9rem;

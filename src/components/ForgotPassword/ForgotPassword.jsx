@@ -31,9 +31,14 @@ const ForgotPassword = () => {
         setLoading(true)
         try{
             const redirectedURL = `${window.location.origin}/reset-password`;
-            await blogauthservice.passwordRecovery(data.email, redirectedURL);
-            toast.success("Reset link sent ! pls check email")
+            await blogauthservice.passwordRecovery({
+                email: data.email,
+                url: redirectedURL,
+            });
+            // 
+            toast.info("If an account exists with this email, a reset link has been sent.");
         }catch(err){
+            
             toast.error(err.message || "Failed to send reset link.")
         }finally{
             setLoading(false)
