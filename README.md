@@ -1,16 +1,36 @@
-# React + Vite
+# Charukavya
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive story-publishing and creative writing platform built with React, Redux Toolkit, and Appwrite.
 
-Currently, two official plugins are available:
+**Live Demo:** https://charukavya.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Charukavya is a full-stack web application designed for writers and readers to publish, discover, and manage stories with a clean reading and editing experience. Built iteratively with a focus on real-world edge cases—such as session state handling, rate-limit feedback, and mobile responsiveness.
 
-## Expanding the ESLint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Authentication & Account Flows:** Sign up, login, email verification, and password recovery powered by Appwrite.
+- **Story Creation & Management:** Rich-text editing with TinyMCE, post creation/editing, feed browsing, and personal dashboard (`/inkStation`).
+- **Author & Reading Experience:** Dedicated story reading view (`/ink-creations/:slug`) and author profile view (`/author/:userId`).
+- **Moderation & Feedback:** Content reporting flows, and support/feedback pages.
+- **Mobile-First Polish:** Responsive layouts and toast notification scaling tuned for smaller viewports (including `< 480px`).
+
+## Tech Stack
+
+- **Frontend:** React, Vite, React Router, Redux Toolkit.
+- **Backend-as-a-Service:** Appwrite (Auth, Database, Storage).
+- **Rich Text & UI:** TinyMCE, React Toastify, CSS.
+- **Deployment:** Vercel.
+
+## Project Structure
+
+src/
+├── appwrite/        # Appwrite service wrappers (auth, database/post services)
+├── components/      # All components with their css, including modals(header, footer, home, login... etc)
+├── pages/           # Route-level pages (AddPost, EditPost, Dashboard)
+├── store/           # Redux store and slices (authSlice, etc.)
+├── App.jsx          # Root layout and initial user session check
+└── main.jsx         # Router setup, modal providers, and toast container
